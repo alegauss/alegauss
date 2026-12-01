@@ -29,7 +29,7 @@ winget install alegauss.ClaudeCodeTray
 
 - <img src="https://alegauss.com/freeharbor/logo.svg" alt="" width="20" height="20" align="top"> **[FreeHarbor](https://alegauss.com/freeharbor/)**: Docker on Windows without Docker Desktop.
 - <img src="https://alegauss.com/aduzi/logo.svg" alt="" width="20" height="20" align="top"> **[Aduzi](https://alegauss.com/aduzi/)**: SSH on Windows without the suite around it.
-- <img src="https://alegauss.com/pportal/logo.svg" alt="" width="20" height="20" align="top"> **[PPortal](https://alegauss.com/pportal/)**: PlayStation Remote Play as a real Windows app.
+- <img src="https://alegauss.com/transmiti/logo.svg" alt="" width="20" height="20" align="top"> **[Transmiti](https://alegauss.com/transmiti/)**: PlayStation Remote Play as a real Windows app.
 - <img src="https://alegauss.com/modelado/icon.svg" alt="" width="20" height="20" align="top"> **[Modelado](https://alegauss.com/modelado/)**: turns a photo into a 3D object or a relief, ready to print, with AI on your own PC.
 - <img src="https://alegauss.com/revelei/icon.svg" alt="" width="20" height="20" align="top"> **[Revelei](https://alegauss.com/revelei/)**: upscales photos, restores faces, removes backgrounds and cleans up noise, with AI on your own PC.
 
