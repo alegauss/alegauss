@@ -23,6 +23,7 @@ winget install alegauss.ClaudeCodeTray
 - <img src="https://alegauss.com/askround/icon.svg" alt="" width="20" height="20" align="top"> **[askround](https://alegauss.com/askround/)**: asks ChatGPT, Gemini, Claude and Perplexity the same question and reads whether your product is named, where, and beside which rivals. CLI and MCP server.
 - <img src="https://alegauss.com/winwright/logo.svg" alt="" width="20" height="20" align="top"> **[winwright](https://alegauss.com/winwright/)**: drives a Windows desktop app from a test, with four verdicts instead of two, so a check that never ran never reads as one that passed.
 - <img src="https://alegauss.com/polyweave/logo.svg" alt="" width="20" height="20" align="top"> **[polyweave](https://alegauss.com/polyweave/)**: makes 3D assets by declaring what they must satisfy, on Blender and Godot.
+- <img src="https://alegauss.com/urdido/icon.svg" alt="" width="20" height="20" align="top"> **[urdido](https://alegauss.com/urdido/)**: builds a narrated video from one declaration, so when the product changes you edit the declaration and rebuild instead of reopening an editing project.
 - <img src="https://alegauss.com/logos/piano.png" alt="" width="20" height="20" align="top"> **[Piano](https://alegauss.com/piano/)**: a piano Claude Code can write scores for, play and teach from; the notes fall onto the keys and you learn to play them.
 
 ## For Windows
