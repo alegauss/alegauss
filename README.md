@@ -2,7 +2,7 @@
 
 ### Alexandre Oliveira
 
-I build open-source tools for working with coding agents without losing track of them, and the Windows apps the platform should have shipped. I also work on [Viglet](https://www.viglet.org): open-source search and content tools for organisations with a lot to publish.
+I build open-source tools for working with coding agents without losing track of them, and the Windows apps the platform should have shipped. I also work on [Viglet](https://www.viglet.org): open-source search and content tools for organisations with a lot to publish. And I run [Jogarei](https://jogarei.com.br/), a catalogue of games made in Brazil.
 
 <br clear="left">
 
@@ -45,6 +45,7 @@ winget install alegauss.ClaudeCodeTray
 
 - <img src="https://skillgist.com/icon.svg" alt="" width="20" height="20" align="top"> **[skillgist](https://skillgist.com/)**: publish a Claude Code skill and get a URL to share; anyone installs it into a project with one command.
 - <img src="https://cursarei.com.br/favicon.svg" alt="" width="20" height="20" align="top"> **[Cursarei](https://cursarei.com.br/)**: an independent directory of Brazilian courses, comparing degrees, MBAs, postgraduate and short courses across institutions in one place.
+- <img src="https://jogarei.com.br/favicon.svg" alt="" width="20" height="20" align="top"> **[Jogarei](https://jogarei.com.br/)**: a catalogue of games made in Brazil, with where to play each one, what it costs and who made it.
 
 ## <img src="assets/japode.svg" alt="" width="28" height="28" align="top"> Japode
 
